@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
-import { Menu, X, Phone, ArrowRight, Home, Info, Wrench, Image, Mail, Quote, MapPin } from "lucide-react";
+import { Menu, X, Phone, ArrowRight, Home, Info, Wrench, Image, Mail, Quote, MapPin, Droplet } from "lucide-react";
 
 
 const mainLinks = [
@@ -21,7 +21,13 @@ export default function Navbar() {
     <header className="sticky top-0 z-50 bg-white shadow-md">
       <div className="flex items-center justify-between px-4 md:px-8 py-3 max-w-7xl mx-auto">
         <Link to="/" className="flex items-center gap-2 flex-shrink-0" onClick={() => setOpen(false)}>
-          <span className="font-extrabold text-navy text-lg">Well Diggers & Water Works</span>
+          <span className="w-8 h-8 rounded-full flex items-center justify-center flex-shrink-0" style={{ background: "#0077B6" }}>
+            <Droplet size={18} className="text-white" fill="white" />
+          </span>
+          <span className="font-extrabold text-lg tracking-tight leading-none">
+            <span style={{ color: "#0E2A47" }}>Well Diggers</span>
+            <span style={{ color: "#0077B6" }}> & Water Works</span>
+          </span>
         </Link>
 
         <nav className="hidden lg:flex items-center gap-6 text-sm font-medium">
