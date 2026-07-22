@@ -16,23 +16,27 @@ export default function SplashScreen() {
           initial={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           transition={{ duration: 0.4, ease: "easeInOut" }}
-          className="fixed inset-0 z-[200] flex flex-col items-center justify-center bg-white gap-4"
+          className="fixed inset-0 z-[200] flex items-center justify-center bg-white"
         >
-          <motion.span
-            initial={{ opacity: 0, scale: 0.85 }}
-            animate={{ opacity: 1, scale: [0.85, 1, 1, 0.97, 1] }}
-            transition={{ duration: 1.3, times: [0, 0.3, 0.6, 0.8, 1], ease: "easeOut" }}
-            className="font-extrabold text-2xl text-navy"
-          >
-            Professional Well Diggers & Water Works Company
-          </motion.span>
-          <div className="w-32 h-1 rounded-full bg-gray-200 overflow-hidden">
-            <motion.div
-              className="h-full rounded-full"
-              style={{ background: "linear-gradient(90deg, #0077B6 0%, #0E2A47 100%)" }}
-              initial={{ x: "-100%" }}
-              animate={{ x: "100%" }}
-              transition={{ duration: 1, repeat: Infinity, ease: "easeInOut" }}
+          <div className="relative w-20 h-20 flex items-center justify-center">
+            {[0, 1, 2].map((i) => (
+              <motion.span
+                key={i}
+                className="absolute rounded-full border-2"
+                style={{ borderColor: "#0077B6" }}
+                initial={{ width: 20, height: 20, opacity: 0.8 }}
+                animate={{ width: 80, height: 80, opacity: 0 }}
+                transition={{
+                  duration: 1.4,
+                  repeat: Infinity,
+                  delay: i * 0.4,
+                  ease: "easeOut",
+                }}
+              />
+            ))}
+            <div
+              className="w-4 h-4 rounded-full"
+              style={{ background: "#0077B6" }}
             />
           </div>
         </motion.div>
