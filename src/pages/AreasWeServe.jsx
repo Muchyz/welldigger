@@ -3,22 +3,28 @@ import { Helmet } from "react-helmet-async";
 import { MapPin } from "lucide-react";
 
 const areas = [
-  "Kakamega", "Bungoma", "Vihiga", "Siaya", "Busia", "Kisumu",
-  "Webuye", "Mumias", "Butere", "Khwisero", "Malava", "Lugari",
+  "Mombasa", "Kwale", "Kilifi", "Tana River", "Lamu", "Taita-Taveta",
+  "Garissa", "Wajir", "Mandera", "Marsabit", "Isiolo", "Meru",
+  "Tharaka-Nithi", "Embu", "Kitui", "Machakos", "Makueni", "Nyandarua",
+  "Nyeri", "Kirinyaga", "Murang'a", "Kiambu", "Turkana", "West Pokot",
+  "Samburu", "Trans Nzoia", "Uasin Gishu", "Elgeyo-Marakwet", "Nandi", "Baringo",
+  "Laikipia", "Nakuru", "Narok", "Kajiado", "Kericho", "Bomet",
+  "Kakamega", "Vihiga", "Bungoma", "Busia", "Siaya", "Kisumu",
+  "Homa Bay", "Migori", "Kisii", "Nyamira", "Nairobi",
 ];
 
 export default function AreasWeServe() {
   return (
     <>
       <Helmet>
-        <title>Areas We Serve | Well Digging Kakamega, Bungoma & Western Kenya</title>
-        <meta name="description" content="Professional Well Diggers and Water Works Company serves Kakamega, Bungoma, Vihiga, Siaya and surrounding areas in Western Kenya." />
+        <title>Areas We Serve | Primeset Drilling & Supplies</title>
+        <meta name="description" content="Primeset Drilling & Supplies serves Nairobi and all 47 counties across Kenya for borehole drilling, hydrogeological surveys, and water and energy solutions." />
       </Helmet>
     <div className="section-pad max-w-5xl mx-auto">
       <SectionHeading
         eyebrow="Coverage"
         title="Areas We Serve"
-        subtitle="We travel across Kakamega and Western Kenya for well digging and water works projects."
+        subtitle="We travel across Nairobi and all 47 counties in Kenya for borehole drilling and water and energy projects."
       />
 
       <div className="grid grid-cols-2 md:grid-cols-3 gap-4 mb-10">
@@ -32,7 +38,7 @@ export default function AreasWeServe() {
 
       <div className="bg-navy text-white rounded-xl p-6 text-center">
         <p className="text-gray-300 text-sm">
-          Don't see your area listed? We regularly travel beyond our core coverage zone for well digging and water works — call or WhatsApp us on 0742 504875 to check availability.
+          Don't see your area listed? We regularly travel across the country for borehole drilling and water and energy projects — call or WhatsApp us on 0729 840436 to check availability.
         </p>
       </div>
     </div>

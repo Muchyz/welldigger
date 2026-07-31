@@ -5,16 +5,16 @@ export default function About() {
   return (
     <>
       <Helmet>
-        <title>About Us | Professional Well Diggers and Water Works Company</title>
-        <meta name="description" content="Trusted well digging and water works company based in Kakamega, Kenya." />
+        <title>About Us | Primeset Drilling & Supplies</title>
+        <meta name="description" content="Trusted water and energy solutions company based in Nairobi, Kenya." />
       </Helmet>
       <div className="section-pad max-w-4xl mx-auto">
         <SectionHeading eyebrow="Our Story" title="About Us" />
         <p className="text-slate mb-4">
-          Professional Well Diggers and Water Works Company is based in Kakamega, committed to serving our community by giving access to clean water and making lives better. Water is life.
+          Primeset Drilling & Supplies is based in Nairobi, offering complete water and energy solutions across the country. We are committed to helping homes, schools, and institutions access clean, reliable water.
         </p>
         <p className="text-slate">
-          We offer well digging, well deepening, pump installation, tower construction, piping work, and stone blasting — reliable water solutions for homes, farms, and institutions.
+          We offer hydrogeological surveys, environmental impact assessments, borehole drilling, borehole equipping, test pumping, borehole solarization, water rectification and treatment, and steel tower and tank construction — complete water and energy solutions from site assessment to final installation.
         </p>
       </div>
     </>

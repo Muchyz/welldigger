@@ -1,37 +1,37 @@
 export const testimonials = [
   {
-    quote: "They dug our well fast and the water has never run dry since. Very professional team, and they cleaned up the site properly when they were done.",
+    quote: "The hydrogeological survey pinpointed the right spot on the first try. Drilling went smoothly and we've had strong, reliable water ever since.",
     name: "James Wanyama",
-    company: "Kakamega Farmer",
+    company: "Farmer, Machakos",
   },
   {
-    quote: "Installed our pump and tower in days. Water pressure is excellent all through the compound, even upstairs. Worth every shilling.",
+    quote: "They handled our borehole equipping and the environmental compliance paperwork end to end. Very professional and thorough at every stage.",
     name: "Grace Amondi",
-    company: "Homeowner, Kakamega",
+    company: "Homeowner, Nairobi",
   },
   {
-    quote: "Hit solid rock but they handled the blasting safely and finished the job as promised. No damage to nearby structures at all.",
+    quote: "Test pumping gave us real confidence in the yield before we invested further. No guesswork, just clear numbers and honest advice.",
     name: "Peter Shikuku",
     company: "Local Business Owner",
   },
   {
-    quote: "Our old well had gone dry during the dry season. These guys deepened it in under a week and we've had steady water ever since, even in drought months.",
+    quote: "Our old borehole had weak pressure. They solarized it and now we run entirely off solar with zero electricity costs and steady flow.",
     name: "Rose Nafula",
-    company: "Farmer, Malava",
+    company: "Farmer, Nakuru",
   },
   {
-    quote: "I called them for a quote and they came the same week to assess the site. Honest pricing, no hidden costs, and the piping work was neat and well done.",
+    quote: "I called for a quote and they came the same week for a site assessment. Honest pricing, no hidden costs, and the drilling was done cleanly.",
     name: "Dennis Wafula",
-    company: "Homeowner, Butere",
+    company: "Homeowner, Kisumu",
   },
   {
-    quote: "We needed water for our school's dormitories and kitchen. They built the tower and connected everything, and the pressure has been reliable for over a year now.",
+    quote: "We needed water for our school's dormitories and kitchen. They built the steel tower, treated the water, and pressure has been reliable for over a year.",
     name: "Sister Agnes Nabwire",
-    company: "School Administrator, Mumias",
+    company: "School Administrator, Kakamega",
   },
   {
-    quote: "Very responsive on WhatsApp, answered all my questions before I even booked them. The digging team was punctual and respectful of our compound.",
+    quote: "Very responsive on WhatsApp, answered all my questions before I booked. The team was punctual, respectful of our compound, and explained each step.",
     name: "Collins Barasa",
-    company: "Homeowner, Vihiga",
+    company: "Homeowner, Eldoret",
   },
 ];

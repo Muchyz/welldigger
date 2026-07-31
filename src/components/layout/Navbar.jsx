@@ -1,12 +1,13 @@
 import { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
-import { Menu, X, Phone, ArrowRight, Home, Info, Wrench, Image, Mail, Quote, MapPin, Droplet } from "lucide-react";
+import { Menu, X, Phone, ArrowRight, Home, Info, Sparkles, Wrench, Image, Mail, Quote, MapPin, Droplet } from "lucide-react";
 
 
 const mainLinks = [
   { to: "/", label: "Home", icon: Home },
   { to: "/about", label: "About", icon: Info },
+  { to: "/#why-choose-us", label: "Why Choose Us", icon: Sparkles },
   { to: "/services", label: "Services", icon: Wrench },
   { to: "/gallery", label: "Gallery", icon: Image },
   { to: "/testimonials", label: "Testimonials", icon: Quote },
@@ -25,8 +26,8 @@ export default function Navbar() {
             <Droplet size={18} className="text-white" fill="white" />
           </span>
           <span className="font-extrabold text-lg tracking-tight leading-none">
-            <span style={{ color: "#0E2A47" }}>Well Diggers</span>
-            <span style={{ color: "#0077B6" }}> & Water Works</span>
+            <span style={{ color: "#0E2A47" }}>Primeset</span>
+            <span style={{ color: "#0077B6" }}> Drilling & Supplies</span>
           </span>
         </Link>
 
@@ -45,7 +46,7 @@ export default function Navbar() {
         </nav>
 
         <div className="hidden lg:flex items-center gap-3">
-          <a href="tel:0742504875" className="btn-outline text-sm">
+          <a href="tel:0729840436" className="btn-outline text-sm">
             <Phone size={16} /> Call Now
           </a>
           <Link to="/contact" className="btn-primary text-sm">
@@ -76,7 +77,7 @@ export default function Navbar() {
               className="lg:hidden fixed top-0 right-0 h-full w-[78%] max-w-xs bg-white z-50 shadow-2xl flex flex-col"
             >
               <div className="flex items-center justify-between px-5 py-4 border-b border-gray-100">
-                <span className="font-extrabold text-navy text-sm">Professional Well Diggers</span>
+                <span className="font-extrabold text-navy text-sm">Primeset Drilling & Supplies</span>
                 <button onClick={() => setOpen(false)} aria-label="Close menu" className="text-navy">
                   <X size={24} />
                 </button>
@@ -105,7 +106,7 @@ export default function Navbar() {
 
               <div className="px-5 py-4 border-t border-gray-100 flex flex-col gap-2 bg-gray-50/50">
                 <a
-                  href="tel:0742504875"
+                  href="tel:0729840436"
                   className="flex items-center justify-center gap-2 border border-navy/20 text-navy font-semibold rounded-lg py-2.5 text-sm"
                   onClick={() => setOpen(false)}
                 >

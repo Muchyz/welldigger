@@ -39,7 +39,7 @@ export default function Hero() {
       <div className="relative z-10 h-full flex flex-col justify-end px-4 pb-10">
         <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.2 }} className="flex items-center gap-2 mb-2">
           <span className="w-5 h-[2px] bg-brandblue flex-shrink-0" />
-          <span className="text-sky font-bold uppercase tracking-widest text-xs">Kakamega, Kenya</span>
+          <span className="text-sky font-bold uppercase tracking-widest text-xs">Nairobi, Kenya</span>
         </motion.div>
 
         <motion.h1
@@ -53,14 +53,14 @@ export default function Hero() {
         </motion.h1>
 
         <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.3 }} className="text-gray-200 text-sm mb-5 max-w-md">
-          Well digging, pump installation, tower construction, piping, and stone blasting — trusted water works across Kakamega.
+          Borehole drilling, hydrogeological survey, equipping, and water/energy solutions — trusted across Nairobi.
         </motion.p>
 
         <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.35 }} className="flex gap-2">
           <Link to="/contact" className="flex-1 flex items-center justify-center gap-1 bg-brandblue text-white font-bold rounded-lg py-3 text-sm">
             Free Quote <ArrowRight size={14} />
           </Link>
-          <a href="tel:0742504875" className="flex-1 flex items-center justify-center gap-1 border border-white/30 bg-white/10 text-white font-semibold rounded-lg py-3 text-sm">
+          <a href="tel:0729840436" className="flex-1 flex items-center justify-center gap-1 border border-white/30 bg-white/10 text-white font-semibold rounded-lg py-3 text-sm">
             <Phone size={14} /> Call Now
           </a>
         </motion.div>

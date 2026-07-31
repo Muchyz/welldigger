@@ -11,7 +11,7 @@ export default function CTA() {
           <Link to="/contact" className="flex items-center justify-center gap-2 bg-white text-brandblue font-bold rounded-lg px-6 py-3 text-sm hover:bg-gray-100 transition shadow-sm">
             Get a Free Quote <ArrowRight size={16} />
           </Link>
-          <a href="tel:0742504875" className="flex items-center justify-center gap-2 border-2 border-white text-white font-semibold rounded-lg px-6 py-3 text-sm hover:bg-white hover:text-brandblue transition">
+          <a href="tel:0729840436" className="flex items-center justify-center gap-2 border-2 border-white text-white font-semibold rounded-lg px-6 py-3 text-sm hover:bg-white hover:text-brandblue transition">
             <Phone size={16} /> Call Now
           </a>
         </div>

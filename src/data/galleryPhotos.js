@@ -1,19 +1,19 @@
-import wellShaft from "../assets/gallery/well-shaft.jpg";
-import wellInside from "../assets/gallery/well-inside.jpg";
-import pumpInstall from "../assets/gallery/pump-install.jpg";
-import waterFlow from "../assets/gallery/water-flow.jpg";
-import tankTopping from "../assets/gallery/tank-topping.jpg";
-import brickLining from "../assets/gallery/brick-lining.jpg";
-import tankFinish from "../assets/gallery/tank-finish.jpg";
-import towerWelding from "../assets/gallery/tower-welding.jpg";
+import hydrogeologicalSurvey from "../assets/gallery/hydrogeological-survey.jpg";
+import environmentalImpactAssessment from "../assets/gallery/environmental-impact-assessment.jpg";
+import boreholeSolarization1 from "../assets/gallery/borehole-solarization-1.jpg";
+import boreholeSolarization2 from "../assets/gallery/borehole-solarization-2.jpg";
+import testPumping from "../assets/gallery/test-pumping.jpg";
+import steelTowerTank from "../assets/gallery/steel-tower-tank.jpg";
+import communityWaterAccess from "../assets/gallery/community-water-access.jpg";
+import dataProcessing from "../assets/gallery/data-processing.jpg";
 
 export const galleryPhotos = [
-  { src: brickLining, alt: "Brick lining a well shaft" },
-  { src: towerWelding, alt: "Welding a water tower frame" },
-  { src: tankTopping, alt: "Finishing a concrete tank cover" },
-  { src: waterFlow, alt: "Water flowing from installed pump" },
-  { src: tankFinish, alt: "Completed tank cover, top view" },
-  { src: wellInside, alt: "View down a dug well shaft" },
-  { src: pumpInstall, alt: "Hand pump installed on well" },
-  { src: wellShaft, alt: "Brick-lined well shaft close-up" },
+  { src: hydrogeologicalSurvey, alt: "Hydrogeological survey team on site" },
+  { src: environmentalImpactAssessment, alt: "Environmental impact assessment team on site" },
+  { src: boreholeSolarization1, alt: "Solar panel installation for borehole solarization" },
+  { src: boreholeSolarization2, alt: "Completed solar-powered borehole setup" },
+  { src: testPumping, alt: "Test pumping equipment and drilling rig on site" },
+  { src: steelTowerTank, alt: "Steel water tower and tank construction" },
+  { src: communityWaterAccess, alt: "Community members accessing clean water from a completed borehole" },
+  { src: dataProcessing, alt: "After data collection, our technical team undertakes thorough processing, interpretation, and integration for proper decision-making before project implementation and execution." },
 ];

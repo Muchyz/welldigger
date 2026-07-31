@@ -19,7 +19,22 @@ export default function ServicesGrid({ preview = false }) {
             <img src={s.photo} alt={s.name} className="h-64 w-full object-cover object-top" />
             <div className="p-5">
               <h3 className="text-lg font-bold text-navy mb-2">{s.name}</h3>
-              <p className="text-sm text-slate">{s.description}</p>
+              <p className="text-sm text-slate mb-3">{s.description}</p>
+              <div className="flex items-baseline gap-2 flex-wrap">
+                {s.price ? (
+                  <>
+                    <span className="text-lg font-extrabold text-brandblue">{s.price}</span>
+                    {s.originalPrice && (
+                      <span className="text-sm text-gray-400 line-through">{s.originalPrice}</span>
+                    )}
+                  </>
+                ) : (
+                  <span className="text-sm font-semibold text-brandblue">Contact us for a quote</span>
+                )}
+              </div>
+              {s.priceNote && (
+                <p className="text-xs text-gray-500 mt-1">{s.priceNote}</p>
+              )}
             </div>
           </Card>
         </motion.div>

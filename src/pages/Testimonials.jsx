@@ -7,15 +7,15 @@ export default function Testimonials() {
   return (
     <>
       <Helmet>
-        <title>Client Testimonials | Professional Well Diggers & Water Works</title>
-        <meta name="description" content="See what clients across Kakamega say about our well digging, pump installation, and water works services." />
+        <title>Client Testimonials | Professional Primeset Drilling & Supplies</title>
+        <meta name="description" content="See what clients across Nairobi say about our well digging, pump installation, and water works services." />
       </Helmet>
 
       <div className="section-pad max-w-3xl mx-auto">
         <SectionHeading
           eyebrow="Client Feedback"
           title="What Our Clients Say"
-          subtitle="Trusted by homes, farms, and institutions across Kakamega."
+          subtitle="Trusted by homes, farms, and institutions across Nairobi."
         />
 
         <div className="flex flex-col gap-5 mb-12">

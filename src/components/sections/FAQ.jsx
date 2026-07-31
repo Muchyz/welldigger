@@ -9,15 +9,19 @@ const faqGroups = [
     items: [
       {
         q: "What areas do you serve?",
-        a: "We are based in Kakamega and serve surrounding counties including Bungoma, Vihiga, and Siaya. We can also mobilize for projects further out — just ask.",
+        a: "We are based in Nairobi and serve surrounding counties including Kiambu, Machakos, and Kajiado. We can also mobilize for projects further out — just ask.",
       },
       {
-        q: "How deep do you dig?",
-        a: "Well depth depends on your land's water table and soil/rock conditions. We assess your site first and recommend the right depth for reliable year-round water.",
+        q: "What is a hydrogeological survey and do I need one?",
+        a: "It's a geological and geophysical investigation to identify the best location for groundwater on your site. We recommend it before drilling to ensure optimal water yield and avoid costly guesswork.",
       },
       {
-        q: "Do you also deepen existing wells?",
-        a: "Yes. If your well has run dry or lost pressure, we offer well deepening to restore water access without starting from scratch.",
+        q: "Do you handle environmental compliance for boreholes?",
+        a: "Yes. We conduct Environmental Impact Assessments to ensure your borehole or water project meets safety and regulatory requirements.",
+      },
+      {
+        q: "Can you equip an existing borehole?",
+        a: "Yes. We offer borehole equipping services including pump installation and piping, even if the borehole was drilled by another contractor.",
       },
     ],
   },
@@ -26,12 +30,16 @@ const faqGroups = [
     icon: Wallet,
     items: [
       {
-        q: "How much does well digging cost?",
-        a: "Cost depends on depth, soil type, and whether stone blasting is needed. Contact us for a free site assessment and quote.",
+        q: "How much does borehole drilling cost?",
+        a: "Drilling is charged per meter, with the final cost depending on total depth and ground conditions. Contact us for a free site assessment and quote.",
       },
       {
         q: "Do I need to pay upfront?",
         a: "We'll discuss payment terms during your quote — typically a deposit to begin work, with the balance due on completion.",
+      },
+      {
+        q: "How is test pumping priced?",
+        a: "Test pumping is a fixed-fee service used to confirm your borehole's sustainable water yield before full installation. Ask us for current pricing.",
       },
     ],
   },
@@ -41,11 +49,11 @@ const faqGroups = [
     items: [
       {
         q: "How long does a project take?",
-        a: "Simple well digging can take a few days; projects involving stone blasting, tower construction, or piping may take longer. We'll give you a timeline after assessing your site.",
+        a: "A hydrogeological survey and drilling can take a few days; larger projects like tower/tank construction or full borehole equipping may take longer. We'll give you a timeline after assessing your site.",
       },
       {
         q: "How do I get started?",
-        a: "Call or WhatsApp us on 0742 504875 or 0713 813473, or fill out the contact form and we'll schedule a site visit.",
+        a: "Call or WhatsApp us on 0729 840436, or fill out the contact form and we'll schedule a site visit.",
       },
     ],
   },

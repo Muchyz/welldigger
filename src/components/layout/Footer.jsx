@@ -3,6 +3,7 @@ import { Phone, Mail, MapPin, ChevronRight } from "lucide-react";
 
 const quickLinks = [
   { to: "/about", label: "About Us" },
+  { to: "/#why-choose-us", label: "Why Choose Us" },
   { to: "/services", label: "Services" },
   { to: "/gallery", label: "Gallery" },
   { to: "/testimonials", label: "Testimonials" },
@@ -18,13 +19,13 @@ export default function Footer() {
 
       <div className="max-w-7xl mx-auto px-6 py-10 md:py-16 grid gap-10 md:gap-12 md:grid-cols-3">
         <div className="text-center md:text-left pb-8 md:pb-0 border-b border-white/10 md:border-0">
-          <span className="font-extrabold text-xl block mb-3">Professional Well Diggers & Water Works Company</span>
+          <span className="font-extrabold text-xl block mb-3">Professional Primeset Drilling & Supplies</span>
           <p className="text-sm text-gray-300 leading-relaxed max-w-xs mx-auto md:max-w-none md:mx-0">
-            We are a company committed to serving our community, giving access to clean water and making lives better. Water is life.
+            We offer complete water and energy solutions — from hydrogeological surveys and borehole drilling to solarization and water treatment.
           </p>
           <div className="mt-4">
             <a
-              href="https://wa.me/254742504875"
+              href="https://wa.me/254729840436"
               target="_blank"
               rel="noopener noreferrer"
               className="w-9 h-9 rounded-full inline-flex items-center justify-center transition hover:scale-110"
@@ -67,15 +68,15 @@ export default function Footer() {
           <ul className="space-y-4 text-sm text-gray-300">
             <li className="flex items-center gap-3">
               <span className="bg-white/10 p-2 rounded-full"><Phone size={15} className="text-sky" /></span>
-              0742 504875 / 0713 813473
+              0729 840436
             </li>
             <li className="flex items-center gap-3">
               <span className="bg-white/10 p-2 rounded-full"><Mail size={15} className="text-sky" /></span>
-              info@welldiggerske.co.ke
+              primesetsupplies@gmail.com
             </li>
             <li className="flex items-start gap-3">
               <span className="bg-white/10 p-2 rounded-full mt-0.5"><MapPin size={15} className="text-sky" /></span>
-              Kakamega, Kenya
+              Nairobi, Kenya
             </li>
           </ul>
         </div>
@@ -100,7 +101,7 @@ export default function Footer() {
             Muchyz Digital Agency
           </a>
         </div>
-        © {new Date().getFullYear()} Professional Well Diggers and Water Works Company. All rights reserved.
+        © {new Date().getFullYear()} Primeset Drilling & Supplies. All rights reserved.
       </div>
     </footer>
   );

@@ -6,8 +6,8 @@ export default function Services() {
   return (
     <>
       <Helmet>
-        <title>Our Services | Professional Well Digger & Water Works</title>
-        <meta name="description" content="Well digging, pump installation, tower construction, piping work and stone blasting services in Kakamega." />
+        <title>Our Services | Primeset Drilling & Supplies</title>
+        <meta name="description" content="Well digging, pump installation, tower construction, piping work and stone blasting services in Nairobi." />
       </Helmet>
       <div className="section-pad max-w-6xl mx-auto">
         <SectionHeading eyebrow="What We Offer" title="Our Services" subtitle="Complete water works solutions, done professionally." />

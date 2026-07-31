@@ -25,8 +25,8 @@ export default function Contact() {
   return (
     <>
       <Helmet>
-        <title>Contact Us | Professional Well Digger & Water Works</title>
-        <meta name="description" content="Request a free quote. Call 0742 504875 / 0713 813473. Based in Kakamega, Kenya." />
+        <title>Contact Us | Primeset Drilling & Supplies</title>
+        <meta name="description" content="Request a free quote. Call 0729 840436. Based in Nairobi, Kenya." />
       </Helmet>
       <div className="section-pad max-w-6xl mx-auto">
         <SectionHeading eyebrow="Get In Touch" title="Contact & Request a Quote" />
@@ -39,18 +39,21 @@ export default function Contact() {
               <form onSubmit={handleSubmit} className="space-y-4">
                 {error && (
                   <p className="text-red-600 font-semibold bg-red-50 border border-red-200 rounded-lg px-4 py-2">
-                    Something went wrong. Please call us at 0742 504875 / 0713 813473.
+                    Something went wrong. Please call us at 0729 840436.
                   </p>
                 )}
                 <input name="name" required placeholder="Full Name" className="w-full border rounded-lg px-4 py-2" />
                 <input name="phone" required placeholder="Phone Number" className="w-full border rounded-lg px-4 py-2" />
                 <select name="service" className="w-full border rounded-lg px-4 py-2">
                   <option value="">Service Needed</option>
-                  <option>Well Digging</option>
-                  <option>Pump Installation</option>
-                  <option>Tower Construction</option>
-                  <option>Piping Work</option>
-                  <option>Stone Blasting</option>
+                  <option>Hydrogeological Survey</option>
+                  <option>Environmental Impact Assessment</option>
+                  <option>Borehole Drilling</option>
+                  <option>Borehole Equipping</option>
+                  <option>Test Pumping</option>
+                  <option>Borehole Solarization</option>
+                  <option>Water Rectification and Treatment</option>
+                  <option>Steel Tower and Tank Construction</option>
                 </select>
                 <input name="location" placeholder="Project Location" className="w-full border rounded-lg px-4 py-2" />
                 <textarea name="message" placeholder="Additional Details" rows={4} className="w-full border rounded-lg px-4 py-2" />
@@ -62,16 +65,16 @@ export default function Contact() {
           <div>
             <h3 className="font-bold text-navy text-lg mb-4">Reach Us Directly</h3>
             <ul className="space-y-4 mb-8 text-slate">
-              <li className="flex items-center gap-3"><Phone className="text-brandblue" /> 0742 504875 / 0713 813473</li>
-              <li className="flex items-center gap-3"><Mail className="text-brandblue" /> info@welldiggerske.co.ke</li>
-              <li className="flex items-start gap-3"><MapPin className="text-brandblue mt-1" /> Kakamega, Kenya</li>
+              <li className="flex items-center gap-3"><Phone className="text-brandblue" /> 0729 840436</li>
+              <li className="flex items-center gap-3"><Mail className="text-brandblue" /> primesetsupplies@gmail.com</li>
+              <li className="flex items-start gap-3"><MapPin className="text-brandblue mt-1" /> Nairobi, Kenya</li>
             </ul>
             <div className="rounded-xl overflow-hidden shadow-md h-64">
               <iframe
                 title="Location"
                 className="w-full h-full"
                 loading="lazy"
-                src="https://maps.google.com/maps?q=Kakamega%20Kenya&t=&z=12&ie=UTF8&iwloc=&output=embed"
+                src="https://maps.google.com/maps?q=Nairobi%20Kenya&t=&z=12&ie=UTF8&iwloc=&output=embed"
               />
             </div>
           </div>
